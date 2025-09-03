@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mykanomii/static/css/main.62c5ef9d.css",
+    "main.js": "/mykanomii/static/js/main.72e77f7a.js",
+    "index.html": "/mykanomii/index.html",
+    "main.62c5ef9d.css.map": "/mykanomii/static/css/main.62c5ef9d.css.map",
+    "main.72e77f7a.js.map": "/mykanomii/static/js/main.72e77f7a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.62c5ef9d.css",
+    "static/js/main.72e77f7a.js"
+  ]
+}
